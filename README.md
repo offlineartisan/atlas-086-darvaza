@@ -1,10 +1,16 @@
 # atlas-086-darvaza
 
-Tempo-synced multichannel gate with twist on close
+**Closing gate** · Gate a signal into a detuned granular tail.
+
+![Atlas 086 Closing gate CLAP editor with Rate, Threshold, Twist and Floor controls](docs/screenshot.png)
+
+[More in Glitch and rhythm](https://github.com/offlineartisan/gedk-atlas#glitch-and-rhythm) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [igorski/darvaza](https://github.com/igorski/darvaza) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Tempo-synced multichannel gate with twist on close
 
 ## Download (Linux & macOS CLAP)
 
