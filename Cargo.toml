@@ -1,6 +1,6 @@
 [package]
 name = "atlas-086-darvaza"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "Tempo-synced multichannel gate with twist on close"
